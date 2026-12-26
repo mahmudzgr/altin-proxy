@@ -219,8 +219,8 @@
       "alis": "51,400",
       "satis": "51,625",
       "fark": "0,24",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -229,8 +229,8 @@
       "alis": "54,844",
       "satis": "55,189",
       "fark": "0,20",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -239,8 +239,8 @@
       "alis": "65,447",
       "satis": "65,995",
       "fark": "0,24",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -249,8 +249,8 @@
       "alis": "59,215",
       "satis": "59,683",
       "fark": "0,24",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -259,8 +259,8 @@
       "alis": "32,863",
       "satis": "33,448",
       "fark": "0,24",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -269,8 +269,8 @@
       "alis": "35,538",
       "satis": "35,905",
       "fark": "0,24",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -279,8 +279,8 @@
       "alis": "13,670",
       "satis": "13,878",
       "fark": "0,24",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "genel_trend": "up",
       "type": "doviz"
     },
@@ -301,7 +301,7 @@
       "alis": "1,0670",
       "satis": "1,0690",
       "fark": "-0,05",
-      "alis_trend": "down",
+      "alis_trend": "neutral",
       "satis_trend": "neutral",
       "genel_trend": "down",
       "type": "capraz"
@@ -436,5 +436,5 @@
     }
   ],
   "guncelleme": "00:12:35",
-  "cekme_zamani": "2026-12-26T16:43:45Z"
+  "cekme_zamani": "2026-12-26T20:34:39Z"
 }
