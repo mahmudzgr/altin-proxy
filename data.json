@@ -213,8 +213,160 @@
       "fark": "-1,65"
     }
   ],
-  "doviz": [],
-  "capraz": [],
+  "doviz": [
+    {
+      "urun": "USD/TL",
+      "alis": "51,370",
+      "satis": "51,500",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    },
+    {
+      "urun": "EUR/TL",
+      "alis": "54,822",
+      "satis": "55,056",
+      "fark": "-0,05",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "down",
+      "type": "doviz"
+    },
+    {
+      "urun": "GBP/TL",
+      "alis": "65,408",
+      "satis": "65,835",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    },
+    {
+      "urun": "CHF/TL",
+      "alis": "59,181",
+      "satis": "59,538",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    },
+    {
+      "urun": "AUD/TL",
+      "alis": "32,844",
+      "satis": "33,367",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    },
+    {
+      "urun": "CAD/TL",
+      "alis": "35,517",
+      "satis": "35,818",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    },
+    {
+      "urun": "SAR/TL",
+      "alis": "13,662",
+      "satis": "13,844",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    },
+    {
+      "urun": "JPY/TL",
+      "alis": "0,314",
+      "satis": "0,318",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "doviz"
+    }
+  ],
+  "capraz": [
+    {
+      "urun": "EUR/USD",
+      "alis": "1,0672",
+      "satis": "1,0690",
+      "fark": "-0,05",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "down",
+      "type": "capraz"
+    },
+    {
+      "urun": "GBP/USD",
+      "alis": "1,2733",
+      "satis": "1,2784",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "capraz"
+    },
+    {
+      "urun": "USD/CHF",
+      "alis": "0,8650",
+      "satis": "0,8680",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "capraz"
+    },
+    {
+      "urun": "AUD/USD",
+      "alis": "0,6394",
+      "satis": "0,6479",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "capraz"
+    },
+    {
+      "urun": "USD/CAD",
+      "alis": "1,4378",
+      "satis": "1,4463",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "capraz"
+    },
+    {
+      "urun": "USD/JPY",
+      "alis": "162,1210",
+      "satis": "163,8770",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "capraz"
+    },
+    {
+      "urun": "USD/SAR",
+      "alis": "3,7200",
+      "satis": "3,7600",
+      "fark": "0,00",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
+      "genel_trend": "neutral",
+      "type": "capraz"
+    }
+  ],
   "darphane": [
     {
       "y_alis_trend": "neutral",
@@ -284,5 +436,5 @@
     }
   ],
   "guncelleme": "00:12:35",
-  "cekme_zamani": "2026-12-26T10:37:11Z"
+  "cekme_zamani": "2026-12-26T10:45:37Z"
 }

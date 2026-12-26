@@ -1,6 +1,6 @@
 # Altın Fiyat Proxy
 
-Her 5 dakikada bir Topaloğlu Altın canlı piyasa servisinden (`canlipiyasa.topaloglualtin.com`) fiyatları çeker ve `data.json`'a kaydeder.
+Her 5 dakikada bir Topaloğlu Altın canlı piyasa servisinden (`canlipiyasa.topaloglualtin.com`) altın, sarrafiye ve darphane fiyatlarını çeker ve `data.json`'a kaydeder. Topaloğlu Altın'ın gizlediği döviz ve çapraz kurları aynı Kapalıçarşı piyasasını sunan Hakan Altın API'si (yedek olarak Altınkaynak) üzerinden otomatik olarak tamamlar.
 
 ## Kullanım
 
