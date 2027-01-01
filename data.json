@@ -1,19 +1,19 @@
 {
   "altin": [
     {
-      "genel_trend": "neutral",
+      "genel_trend": "down",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
       "type": "altin",
       "urun": "HAS ALTIN",
-      "alis": "6.005,10",
+      "alis": "6.005,11",
       "satis": "6.051,04",
-      "fark": "0,00"
+      "fark": "-0,54"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "altin",
       "urun": "22 AYAR",
       "alis": "5.482,65",
@@ -22,8 +22,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "altin",
       "urun": "GRAM ALTIN",
       "alis": "5.982,08",
@@ -31,19 +31,19 @@
       "fark": "-1,43"
     },
     {
-      "genel_trend": "neutral",
+      "genel_trend": "down",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
       "type": "altin",
       "urun": "ALTIN GÜMÜŞ",
       "alis": "78,44",
-      "satis": "88,35",
-      "fark": "0,00"
+      "satis": "88,36",
+      "fark": "-10,39"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "altin",
       "urun": "14 AYAR",
       "alis": "3.435,86",
@@ -52,8 +52,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "altin",
       "urun": "GÜMÜŞ TL",
       "alis": "68,68",
@@ -62,8 +62,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "altin",
       "urun": "GÜMÜŞ KÜLÇE",
       "alis": "68.683",
@@ -74,8 +74,8 @@
   "sarrafiye": [
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "YENİ ÇEYREK",
       "alis": "9.763,00",
@@ -84,8 +84,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "ESKİ ÇEYREK",
       "alis": "9.753,00",
@@ -94,8 +94,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "YENİ YARIM",
       "alis": "19.371,00",
@@ -104,8 +104,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "ESKİ YARIM",
       "alis": "19.371,00",
@@ -114,8 +114,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "YENİ TAM",
       "alis": "38.738,00",
@@ -124,8 +124,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "ESKİ TAM",
       "alis": "38.738,00",
@@ -134,8 +134,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "YENİ ATA",
       "alis": "40.134,00",
@@ -144,8 +144,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "ESKİ ATA",
       "alis": "39.804,00",
@@ -154,8 +154,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "YENİ ATA5",
       "alis": "199.975,00",
@@ -164,8 +164,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "ESKİ ATA5",
       "alis": "199.375,00",
@@ -174,8 +174,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "REŞAT",
       "alis": "39.534,00",
@@ -184,8 +184,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "REŞAT5",
       "alis": "198.175,00",
@@ -194,8 +194,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "YENİ GREMSE",
       "alis": "96.687,00",
@@ -204,8 +204,8 @@
     },
     {
       "genel_trend": "down",
-      "alis_trend": "up",
-      "satis_trend": "up",
+      "alis_trend": "neutral",
+      "satis_trend": "neutral",
       "type": "sarrafiye",
       "urun": "ESKİ GREMSE",
       "alis": "96.687,00",
@@ -396,9 +396,9 @@
       "e_alis_trend": "neutral",
       "e_satis_trend": "neutral",
       "urun": "Tek",
-      "yeni_alis": "6,4509",
+      "yeni_alis": "6,4508",
       "yeni_satis": "6,5138",
-      "eski_alis": "6,4509",
+      "eski_alis": "6,4508",
       "eski_satis": "6,4637"
     },
     {
@@ -429,12 +429,12 @@
       "e_alis_trend": "neutral",
       "e_satis_trend": "neutral",
       "urun": "Ata 5'li",
-      "yeni_alis": "33,3009",
+      "yeni_alis": "33,3008",
       "yeni_satis": "33,4351",
       "eski_alis": "33,2009",
       "eski_satis": "33,3528"
     }
   ],
-  "guncelleme": "05:19:42",
-  "cekme_zamani": "2027-01-01T02:19:45Z"
+  "guncelleme": "13:28:59",
+  "cekme_zamani": "2027-01-01T10:29:01Z"
 }
