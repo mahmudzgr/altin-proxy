@@ -8,7 +8,7 @@
       "urun": "HAS ALTIN",
       "alis": "6.005,11",
       "satis": "6.051,04",
-      "fark": "-0,54"
+      "fark": "-0,84"
     },
     {
       "genel_trend": "down",
@@ -18,17 +18,17 @@
       "urun": "22 AYAR",
       "alis": "5.482,65",
       "satis": "5.577,68",
-      "fark": "-3,41"
+      "fark": "-3,70"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "altin",
       "urun": "GRAM ALTIN",
       "alis": "5.982,08",
       "satis": "6.065,26",
-      "fark": "-1,43"
+      "fark": "-1,73"
     },
     {
       "genel_trend": "down",
@@ -38,7 +38,7 @@
       "urun": "ALTIN GÜMÜŞ",
       "alis": "78,44",
       "satis": "88,36",
-      "fark": "-10,39"
+      "fark": "-10,42"
     },
     {
       "genel_trend": "down",
@@ -48,7 +48,7 @@
       "urun": "14 AYAR",
       "alis": "3.435,86",
       "satis": "3.746,43",
-      "fark": "-26,03"
+      "fark": "-26,23"
     },
     {
       "genel_trend": "down",
@@ -58,7 +58,7 @@
       "urun": "GÜMÜŞ TL",
       "alis": "68,68",
       "satis": "76,28",
-      "fark": "-9,98"
+      "fark": "-10,26"
     },
     {
       "genel_trend": "down",
@@ -68,149 +68,149 @@
       "urun": "GÜMÜŞ KÜLÇE",
       "alis": "68.683",
       "satis": "76.981",
-      "fark": "-9,67"
+      "fark": "-9,95"
     }
   ],
   "sarrafiye": [
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "YENİ ÇEYREK",
       "alis": "9.763,00",
       "satis": "9.887,00",
-      "fark": "-1,20"
+      "fark": "-1,50"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "ESKİ ÇEYREK",
       "alis": "9.753,00",
       "satis": "9.868,00",
-      "fark": "-1,02"
+      "fark": "-1,31"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "YENİ YARIM",
       "alis": "19.371,00",
       "satis": "19.771,00",
-      "fark": "-1,90"
+      "fark": "-2,20"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "ESKİ YARIM",
       "alis": "19.371,00",
       "satis": "19.632,00",
-      "fark": "-1,21"
+      "fark": "-1,51"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "YENİ TAM",
       "alis": "38.738,00",
       "satis": "39.415,00",
-      "fark": "-1,59"
+      "fark": "-1,88"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "ESKİ TAM",
       "alis": "38.738,00",
       "satis": "39.112,00",
-      "fark": "-0,82"
+      "fark": "-1,12"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "YENİ ATA",
       "alis": "40.134,00",
       "satis": "40.455,00",
-      "fark": "-0,74"
+      "fark": "-1,04"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "ESKİ ATA",
       "alis": "39.804,00",
       "satis": "40.192,00",
-      "fark": "-0,89"
+      "fark": "-1,19"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "YENİ ATA5",
       "alis": "199.975,00",
       "satis": "202.317,00",
-      "fark": "-0,87"
+      "fark": "-1,16"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "ESKİ ATA5",
       "alis": "199.375,00",
       "satis": "201.819,00",
-      "fark": "-1,01"
+      "fark": "-1,31"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "REŞAT",
       "alis": "39.534,00",
       "satis": "41.055,00",
-      "fark": "-0,49"
+      "fark": "-0,79"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "REŞAT5",
       "alis": "198.175,00",
       "satis": "202.917,00",
-      "fark": "-0,86"
+      "fark": "-1,16"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "YENİ GREMSE",
       "alis": "96.687,00",
       "satis": "98.758,00",
-      "fark": "-1,81"
+      "fark": "-2,11"
     },
     {
       "genel_trend": "down",
-      "alis_trend": "neutral",
-      "satis_trend": "neutral",
+      "alis_trend": "up",
+      "satis_trend": "up",
       "type": "sarrafiye",
       "urun": "ESKİ GREMSE",
       "alis": "96.687,00",
       "satis": "98.058,00",
-      "fark": "-1,21"
+      "fark": "-1,50"
     }
   ],
   "doviz": [
@@ -228,50 +228,50 @@
       "urun": "EUR/TL",
       "alis": "54,414",
       "satis": "54,609",
-      "fark": "0,02",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "doviz"
     },
     {
       "urun": "GBP/TL",
       "alis": "65,159",
       "satis": "65,560",
-      "fark": "0,01",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "doviz"
     },
     {
       "urun": "CHF/TL",
       "alis": "58,744",
       "satis": "59,074",
-      "fark": "0,02",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "doviz"
     },
     {
       "urun": "AUD/TL",
       "alis": "32,847",
       "satis": "33,360",
-      "fark": "0,03",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "doviz"
     },
     {
       "urun": "CAD/TL",
       "alis": "35,464",
       "satis": "35,748",
-      "fark": "0,01",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "doviz"
     },
     {
@@ -300,50 +300,50 @@
       "urun": "EUR/USD",
       "alis": "1,0520",
       "satis": "1,0535",
-      "fark": "0,02",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "capraz"
     },
     {
       "urun": "GBP/USD",
       "alis": "1,2597",
       "satis": "1,2648",
-      "fark": "0,02",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "capraz"
     },
     {
       "urun": "USD/CHF",
       "alis": "0,8775",
       "satis": "0,8806",
-      "fark": "-0,01",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "down",
+      "genel_trend": "neutral",
       "type": "capraz"
     },
     {
       "urun": "AUD/USD",
       "alis": "0,6350",
       "satis": "0,6436",
-      "fark": "0,03",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "up",
+      "genel_trend": "neutral",
       "type": "capraz"
     },
     {
       "urun": "USD/CAD",
       "alis": "1,4500",
       "satis": "1,4586",
-      "fark": "-0,01",
+      "fark": "0,00",
       "alis_trend": "neutral",
       "satis_trend": "neutral",
-      "genel_trend": "down",
+      "genel_trend": "neutral",
       "type": "capraz"
     },
     {
@@ -435,6 +435,6 @@
       "eski_satis": "33,3528"
     }
   ],
-  "guncelleme": "21:35:03",
-  "cekme_zamani": "2027-01-01T18:40:03Z"
+  "guncelleme": "03:20:03",
+  "cekme_zamani": "2027-01-02T00:23:51Z"
 }
